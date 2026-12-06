@@ -1,0 +1,7 @@
+# Local secrets & runtime SQLite state — NEVER commit
+.env
+data/
+*.db
+__pycache__/
+*.pyc
+.DS_Store
